@@ -1,0 +1,2 @@
+# GameBooster
+Um sistema gamer 
